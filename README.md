@@ -40,7 +40,7 @@
 
 <!-- ANILIST_ACTIVITY:start -->
 
--   📖 Read chapter 1 - 24 of [The Transfer Assassin](https://anilist.co/manga/213441) (07:22 29 November 2026)
+-   📖 Read chapter 1 - 27 of [The Transfer Assassin](https://anilist.co/manga/213441) (17:30 29 November 2026)
 -   📖 Plans to read [The Transfer Assassin](https://anilist.co/manga/213441) (02:05 29 November 2026)
 -   📖 Read chapter 35 of [Dungeon-eul Geurineun Hwaga](https://anilist.co/manga/213942) (02:02 29 November 2026)
 -   📖 Read chapter 104 of [Blink Master of the Magic Academy](https://anilist.co/manga/178379) (01:49 29 November 2026)
