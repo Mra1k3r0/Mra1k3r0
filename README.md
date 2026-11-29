@@ -40,11 +40,11 @@
 
 <!-- ANILIST_ACTIVITY:start -->
 
+-   📖 Read chapter 1 - 24 of [The Transfer Assassin](https://anilist.co/manga/213441) (07:22 29 November 2026)
+-   📖 Plans to read [The Transfer Assassin](https://anilist.co/manga/213441) (02:05 29 November 2026)
+-   📖 Read chapter 35 of [Dungeon-eul Geurineun Hwaga](https://anilist.co/manga/213942) (02:02 29 November 2026)
+-   📖 Read chapter 104 of [Blink Master of the Magic Academy](https://anilist.co/manga/178379) (01:49 29 November 2026)
 -   📖 Read chapter 74 of [The Villain's Survival Route](https://anilist.co/manga/187427) (13:05 28 November 2026)
--   📖 Read chapter 197 of [Lout of Count’s Family](https://anilist.co/manga/123573) (12:58 28 November 2026)
--   📖 Read chapter 63 of [The Patron of Villains](https://anilist.co/manga/201009) (06:06 28 November 2026)
--   📖 Read chapter 63 of [Rebirth of the Divine Demon](https://anilist.co/manga/199222) (09:36 27 November 2026)
--   📖 Read chapter 10 - 60 of [Unrivaled Spear Ghost](https://anilist.co/manga/201755) (13:33 26 November 2026)
 
 <!-- ANILIST_ACTIVITY:end -->
 
