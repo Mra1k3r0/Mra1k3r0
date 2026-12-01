@@ -40,11 +40,11 @@
 
 <!-- ANILIST_ACTIVITY:start -->
 
+-   📖 Read chapter 1 - 2 of [Resurrection Boy](https://anilist.co/manga/208091) (05:30 01 December 2026)
 -   📖 Plans to read [Resurrection Boy](https://anilist.co/manga/208091) (05:00 30 November 2026)
 -   📖 Read chapter 1 - 27 of [The Transfer Assassin](https://anilist.co/manga/213441) (17:30 29 November 2026)
 -   📖 Plans to read [The Transfer Assassin](https://anilist.co/manga/213441) (02:05 29 November 2026)
 -   📖 Read chapter 35 of [Dungeon-eul Geurineun Hwaga](https://anilist.co/manga/213942) (02:02 29 November 2026)
--   📖 Read chapter 104 of [Blink Master of the Magic Academy](https://anilist.co/manga/178379) (01:49 29 November 2026)
 
 <!-- ANILIST_ACTIVITY:end -->
 
