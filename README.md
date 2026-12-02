@@ -40,11 +40,11 @@
 
 <!-- ANILIST_ACTIVITY:start -->
 
--   📖 Read chapter 1 - 2 of [Resurrection Boy](https://anilist.co/manga/208091) (05:30 01 December 2026)
+-   📖 Read chapter 181 of [The Novel's Extra](https://anilist.co/manga/152128) (00:23 02 December 2026)
+-   📖 Read chapter 88 of [The Genius Swordsman of Mount Hua](https://anilist.co/manga/188155) (00:17 02 December 2026)
+-   📖 Read chapter 1 - 7 of [Resurrection Boy](https://anilist.co/manga/208091) (16:58 01 December 2026)
 -   📖 Plans to read [Resurrection Boy](https://anilist.co/manga/208091) (05:00 30 November 2026)
 -   📖 Read chapter 1 - 27 of [The Transfer Assassin](https://anilist.co/manga/213441) (17:30 29 November 2026)
--   📖 Plans to read [The Transfer Assassin](https://anilist.co/manga/213441) (02:05 29 November 2026)
--   📖 Read chapter 35 of [Dungeon-eul Geurineun Hwaga](https://anilist.co/manga/213942) (02:02 29 November 2026)
 
 <!-- ANILIST_ACTIVITY:end -->
 
