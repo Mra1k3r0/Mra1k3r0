@@ -40,11 +40,11 @@
 
 <!-- ANILIST_ACTIVITY:start -->
 
+-   📖 Read chapter 63 of [Unrivaled Spear Ghost](https://anilist.co/manga/201755) (19:19 04 December 2026)
+-   📖 Read chapter 64 of [The Patron of Villains](https://anilist.co/manga/201009) (19:10 04 December 2026)
+-   📖 Read chapter 64 of [Rebirth of the Divine Demon](https://anilist.co/manga/199222) (18:59 04 December 2026)
 -   📖 Read chapter 45 of [Life of a Demon Hunter](https://anilist.co/manga/208364) (03:13 04 December 2026)
 -   📖 Read chapter 61 - 62 of [Unrivaled Spear Ghost](https://anilist.co/manga/201755) (04:37 03 December 2026)
--   📖 Read chapter 45 of [The Shepherd Wizard](https://anilist.co/manga/208208) (04:22 03 December 2026)
--   📖 Read chapter 149 of [Reincarnated Murim Lord](https://anilist.co/manga/176790) (04:14 03 December 2026)
--   📖 Read chapter 8 - 27 of [Resurrection Boy](https://anilist.co/manga/208091) (17:55 02 December 2026)
 
 <!-- ANILIST_ACTIVITY:end -->
 
