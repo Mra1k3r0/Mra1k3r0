@@ -40,11 +40,11 @@
 
 <!-- ANILIST_ACTIVITY:start -->
 
+-   📖 Read chapter 38 of [The Martial Genius Who Remembers Everything](https://anilist.co/manga/211415) (17:31 08 December 2026)
 -   📖 Read chapter 105 of [Blink Master of the Magic Academy](https://anilist.co/manga/178379) (04:43 06 December 2026)
 -   📖 Read chapter 36 - 37 of [The Martial Genius Who Remembers Everything](https://anilist.co/manga/211415) (04:24 05 December 2026)
 -   📖 Read chapter 63 of [Unrivaled Spear Ghost](https://anilist.co/manga/201755) (19:19 04 December 2026)
 -   📖 Read chapter 64 of [The Patron of Villains](https://anilist.co/manga/201009) (19:10 04 December 2026)
--   📖 Read chapter 64 of [Rebirth of the Divine Demon](https://anilist.co/manga/199222) (18:59 04 December 2026)
 
 <!-- ANILIST_ACTIVITY:end -->
 
