@@ -40,11 +40,11 @@
 
 <!-- ANILIST_ACTIVITY:start -->
 
+-   📖 Read chapter 65 of [Rebirth of the Divine Demon](https://anilist.co/manga/199222) (08:31 11 December 2026)
+-   📖 Read chapter 65 of [The Patron of Villains](https://anilist.co/manga/201009) (08:24 11 December 2026)
 -   📖 Read chapter 46 of [The Shepherd Wizard](https://anilist.co/manga/208208) (06:08 10 December 2026)
 -   📖 Read chapter 46 of [Life of a Demon Hunter](https://anilist.co/manga/208364) (00:28 09 December 2026)
 -   📖 Read chapter 150 of [Reincarnated Murim Lord](https://anilist.co/manga/176790) (00:23 09 December 2026)
--   📖 Read chapter 38 of [The Martial Genius Who Remembers Everything](https://anilist.co/manga/211415) (17:31 08 December 2026)
--   📖 Read chapter 105 of [Blink Master of the Magic Academy](https://anilist.co/manga/178379) (04:43 06 December 2026)
 
 <!-- ANILIST_ACTIVITY:end -->
 
