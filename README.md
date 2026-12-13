@@ -40,11 +40,11 @@
 
 <!-- ANILIST_ACTIVITY:start -->
 
+-   📖 Read chapter 106 of [Blink Master of the Magic Academy](https://anilist.co/manga/178379) (20:41 12 December 2026)
+-   📖 Read chapter 33 - 34 of [Nigoru Hitomi de Nani wo Negau: Highserk Senki](https://anilist.co/manga/145369) (14:28 12 December 2026)
+-   📖 Read chapter 75 of [The Villain's Survival Route](https://anilist.co/manga/187427) (14:13 12 December 2026)
+-   📖 Read chapter 198 of [Lout of Count’s Family](https://anilist.co/manga/123573) (14:08 12 December 2026)
 -   📖 Read chapter 65 of [Rebirth of the Divine Demon](https://anilist.co/manga/199222) (08:31 11 December 2026)
--   📖 Read chapter 65 of [The Patron of Villains](https://anilist.co/manga/201009) (08:24 11 December 2026)
--   📖 Read chapter 46 of [The Shepherd Wizard](https://anilist.co/manga/208208) (06:08 10 December 2026)
--   📖 Read chapter 46 of [Life of a Demon Hunter](https://anilist.co/manga/208364) (00:28 09 December 2026)
--   📖 Read chapter 150 of [Reincarnated Murim Lord](https://anilist.co/manga/176790) (00:23 09 December 2026)
 
 <!-- ANILIST_ACTIVITY:end -->
 
