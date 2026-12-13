@@ -40,11 +40,11 @@
 
 <!-- ANILIST_ACTIVITY:start -->
 
+-   📖 Read chapter 114 - 117 of [The Legendary Hero is an Academy Honors Student](https://anilist.co/manga/185979) (13:59 13 December 2026)
+-   📖 Read chapter 39 of [The Martial Genius Who Remembers Everything](https://anilist.co/manga/211415) (04:15 13 December 2026)
 -   📖 Read chapter 106 of [Blink Master of the Magic Academy](https://anilist.co/manga/178379) (20:41 12 December 2026)
 -   📖 Read chapter 33 - 34 of [Nigoru Hitomi de Nani wo Negau: Highserk Senki](https://anilist.co/manga/145369) (14:28 12 December 2026)
 -   📖 Read chapter 75 of [The Villain's Survival Route](https://anilist.co/manga/187427) (14:13 12 December 2026)
--   📖 Read chapter 198 of [Lout of Count’s Family](https://anilist.co/manga/123573) (14:08 12 December 2026)
--   📖 Read chapter 65 of [Rebirth of the Divine Demon](https://anilist.co/manga/199222) (08:31 11 December 2026)
 
 <!-- ANILIST_ACTIVITY:end -->
 
