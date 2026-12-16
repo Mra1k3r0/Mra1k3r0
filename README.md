@@ -40,11 +40,11 @@
 
 <!-- ANILIST_ACTIVITY:start -->
 
+-   📖 Read chapter 89 - 90 of [The Genius Swordsman of Mount Hua](https://anilist.co/manga/188155) (09:35 16 December 2026)
+-   📖 Read chapter 47 of [The Shepherd Wizard](https://anilist.co/manga/208208) (09:22 16 December 2026)
 -   📖 Read chapter 6 of [Jeuksagi Deulgo Murime Tteoreojida](https://anilist.co/manga/220878) (19:22 14 December 2026)
 -   📖 Read chapter 151 of [Reincarnated Murim Lord](https://anilist.co/manga/176790) (05:42 14 December 2026)
 -   📖 Read chapter 114 - 117 of [The Legendary Hero is an Academy Honors Student](https://anilist.co/manga/185979) (13:59 13 December 2026)
--   📖 Read chapter 39 of [The Martial Genius Who Remembers Everything](https://anilist.co/manga/211415) (04:15 13 December 2026)
--   📖 Read chapter 106 of [Blink Master of the Magic Academy](https://anilist.co/manga/178379) (20:41 12 December 2026)
 
 <!-- ANILIST_ACTIVITY:end -->
 
