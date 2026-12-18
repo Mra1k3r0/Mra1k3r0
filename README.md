@@ -40,7 +40,7 @@
 
 <!-- ANILIST_ACTIVITY:start -->
 
--   📖 Read chapter 1 - 2 of [Crawling My Way to the Top!](https://anilist.co/manga/188621) (10:37 18 December 2026)
+-   📖 Read chapter 1 - 17 of [Crawling My Way to the Top!](https://anilist.co/manga/188621) (17:24 18 December 2026)
 -   📖 Plans to read [Crawling My Way to the Top!](https://anilist.co/manga/188621) (07:10 18 December 2026)
 -   📖 Read chapter 66 of [The Patron of Villains](https://anilist.co/manga/201009) (04:27 18 December 2026)
 -   📖 Read chapter 89 - 90 of [The Genius Swordsman of Mount Hua](https://anilist.co/manga/188155) (09:35 16 December 2026)
