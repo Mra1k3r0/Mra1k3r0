@@ -40,11 +40,11 @@
 
 <!-- ANILIST_ACTIVITY:start -->
 
+-   📖 Read chapter 1 of [Crawling My Way to the Top!](https://anilist.co/manga/188621) (07:16 18 December 2026)
+-   📖 Plans to read [Crawling My Way to the Top!](https://anilist.co/manga/188621) (07:10 18 December 2026)
+-   📖 Read chapter 66 of [The Patron of Villains](https://anilist.co/manga/201009) (04:27 18 December 2026)
 -   📖 Read chapter 89 - 90 of [The Genius Swordsman of Mount Hua](https://anilist.co/manga/188155) (09:35 16 December 2026)
 -   📖 Read chapter 47 of [The Shepherd Wizard](https://anilist.co/manga/208208) (09:22 16 December 2026)
--   📖 Read chapter 6 of [Jeuksagi Deulgo Murime Tteoreojida](https://anilist.co/manga/220878) (19:22 14 December 2026)
--   📖 Read chapter 151 of [Reincarnated Murim Lord](https://anilist.co/manga/176790) (05:42 14 December 2026)
--   📖 Read chapter 114 - 117 of [The Legendary Hero is an Academy Honors Student](https://anilist.co/manga/185979) (13:59 13 December 2026)
 
 <!-- ANILIST_ACTIVITY:end -->
 
