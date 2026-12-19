@@ -40,11 +40,11 @@
 
 <!-- ANILIST_ACTIVITY:start -->
 
+-   📖 Read chapter 67 of [Rebirth of the Divine Demon](https://anilist.co/manga/199222) (07:27 19 December 2026)
+-   📖 Read chapter 64 - 65 of [Unrivaled Spear Ghost](https://anilist.co/manga/201755) (07:23 19 December 2026)
+-   📖 Read chapter 199 of [Lout of Count’s Family](https://anilist.co/manga/123573) (07:17 19 December 2026)
 -   📖 Read chapter 1 - 17 of [Crawling My Way to the Top!](https://anilist.co/manga/188621) (17:24 18 December 2026)
 -   📖 Plans to read [Crawling My Way to the Top!](https://anilist.co/manga/188621) (07:10 18 December 2026)
--   📖 Read chapter 66 of [The Patron of Villains](https://anilist.co/manga/201009) (04:27 18 December 2026)
--   📖 Read chapter 89 - 90 of [The Genius Swordsman of Mount Hua](https://anilist.co/manga/188155) (09:35 16 December 2026)
--   📖 Read chapter 47 of [The Shepherd Wizard](https://anilist.co/manga/208208) (09:22 16 December 2026)
 
 <!-- ANILIST_ACTIVITY:end -->
 
