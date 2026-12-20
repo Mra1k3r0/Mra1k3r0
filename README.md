@@ -40,11 +40,11 @@
 
 <!-- ANILIST_ACTIVITY:start -->
 
+-   📖 Plans to read [Black and White Martial Emperor](https://anilist.co/manga/172932) (11:34 20 December 2026)
+-   📖 Read chapter 183 - 196 of [Cheonhwa Archive's Young Master](https://anilist.co/manga/160693) (09:50 20 December 2026)
+-   📖 Read chapter 118 of [The Legendary Hero is an Academy Honors Student](https://anilist.co/manga/185979) (08:25 20 December 2026)
 -   📖 Read chapter 76 of [The Villain's Survival Route](https://anilist.co/manga/187427) (06:17 20 December 2026)
 -   📖 Read chapter 107 of [Blink Master of the Magic Academy](https://anilist.co/manga/178379) (06:10 20 December 2026)
--   📖 Read chapter 67 of [Rebirth of the Divine Demon](https://anilist.co/manga/199222) (07:27 19 December 2026)
--   📖 Read chapter 64 - 65 of [Unrivaled Spear Ghost](https://anilist.co/manga/201755) (07:23 19 December 2026)
--   📖 Read chapter 199 of [Lout of Count’s Family](https://anilist.co/manga/123573) (07:17 19 December 2026)
 
 <!-- ANILIST_ACTIVITY:end -->
 
