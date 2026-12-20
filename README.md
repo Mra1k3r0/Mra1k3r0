@@ -40,11 +40,11 @@
 
 <!-- ANILIST_ACTIVITY:start -->
 
+-   📖 Read chapter 76 of [The Villain's Survival Route](https://anilist.co/manga/187427) (06:17 20 December 2026)
+-   📖 Read chapter 107 of [Blink Master of the Magic Academy](https://anilist.co/manga/178379) (06:10 20 December 2026)
 -   📖 Read chapter 67 of [Rebirth of the Divine Demon](https://anilist.co/manga/199222) (07:27 19 December 2026)
 -   📖 Read chapter 64 - 65 of [Unrivaled Spear Ghost](https://anilist.co/manga/201755) (07:23 19 December 2026)
 -   📖 Read chapter 199 of [Lout of Count’s Family](https://anilist.co/manga/123573) (07:17 19 December 2026)
--   📖 Read chapter 1 - 17 of [Crawling My Way to the Top!](https://anilist.co/manga/188621) (17:24 18 December 2026)
--   📖 Plans to read [Crawling My Way to the Top!](https://anilist.co/manga/188621) (07:10 18 December 2026)
 
 <!-- ANILIST_ACTIVITY:end -->
 
