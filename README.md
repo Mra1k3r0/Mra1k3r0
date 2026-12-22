@@ -40,7 +40,7 @@
 
 <!-- ANILIST_ACTIVITY:start -->
 
--   📖 Read chapter 1 - 35 of [Black and White Martial Emperor](https://anilist.co/manga/172932) (19:40 21 December 2026)
+-   📖 Read chapter 1 - 64 of [Black and White Martial Emperor](https://anilist.co/manga/172932) (09:32 22 December 2026)
 -   📖 Plans to read [Black and White Martial Emperor](https://anilist.co/manga/172932) (11:34 20 December 2026)
 -   📖 Read chapter 183 - 196 of [Cheonhwa Archive's Young Master](https://anilist.co/manga/160693) (09:50 20 December 2026)
 -   📖 Read chapter 118 of [The Legendary Hero is an Academy Honors Student](https://anilist.co/manga/185979) (08:25 20 December 2026)
