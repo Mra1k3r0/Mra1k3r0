@@ -40,11 +40,11 @@
 
 <!-- ANILIST_ACTIVITY:start -->
 
--   📖 Read chapter 1 - 64 of [Black and White Martial Emperor](https://anilist.co/manga/172932) (09:32 22 December 2026)
+-   📖 Read chapter 90 - 103 of [Black Haze](https://anilist.co/manga/187169) (16:02 22 December 2026)
+-   📖 Read chapter 7 - 8 of [Jeuksagi Deulgo Murime Tteoreojida](https://anilist.co/manga/220878) (15:18 22 December 2026)
+-   📖 Read chapter 1 - 80 of [Black and White Martial Emperor](https://anilist.co/manga/172932) (15:07 22 December 2026)
 -   📖 Plans to read [Black and White Martial Emperor](https://anilist.co/manga/172932) (11:34 20 December 2026)
 -   📖 Read chapter 183 - 196 of [Cheonhwa Archive's Young Master](https://anilist.co/manga/160693) (09:50 20 December 2026)
--   📖 Read chapter 118 of [The Legendary Hero is an Academy Honors Student](https://anilist.co/manga/185979) (08:25 20 December 2026)
--   📖 Read chapter 76 of [The Villain's Survival Route](https://anilist.co/manga/187427) (06:17 20 December 2026)
 
 <!-- ANILIST_ACTIVITY:end -->
 
