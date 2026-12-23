@@ -40,11 +40,11 @@
 
 <!-- ANILIST_ACTIVITY:start -->
 
+-   📖 Read chapter 152 of [Reincarnated Murim Lord](https://anilist.co/manga/176790) (08:36 23 December 2026)
+-   📖 Read chapter 48 of [The Shepherd Wizard](https://anilist.co/manga/208208) (08:36 23 December 2026)
 -   📖 Read chapter 90 - 103 of [Black Haze](https://anilist.co/manga/187169) (16:02 22 December 2026)
 -   📖 Read chapter 7 - 8 of [Jeuksagi Deulgo Murime Tteoreojida](https://anilist.co/manga/220878) (15:18 22 December 2026)
 -   📖 Read chapter 1 - 80 of [Black and White Martial Emperor](https://anilist.co/manga/172932) (15:07 22 December 2026)
--   📖 Plans to read [Black and White Martial Emperor](https://anilist.co/manga/172932) (11:34 20 December 2026)
--   📖 Read chapter 183 - 196 of [Cheonhwa Archive's Young Master](https://anilist.co/manga/160693) (09:50 20 December 2026)
 
 <!-- ANILIST_ACTIVITY:end -->
 
