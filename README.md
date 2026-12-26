@@ -40,11 +40,11 @@
 
 <!-- ANILIST_ACTIVITY:start -->
 
+-   📖 Read chapter 119 of [The Legendary Hero is an Academy Honors Student](https://anilist.co/manga/185979) (19:52 26 December 2026)
+-   📖 Read chapter 108 of [Blink Master of the Magic Academy](https://anilist.co/manga/178379) (19:32 26 December 2026)
 -   📖 Read chapter 40 of [The Martial Genius Who Remembers Everything](https://anilist.co/manga/211415) (06:28 26 December 2026)
 -   📖 Read chapter 81 of [Black and White Martial Emperor](https://anilist.co/manga/172932) (17:55 25 December 2026)
 -   📖 Read chapter 200 of [Lout of Count’s Family](https://anilist.co/manga/123573) (17:30 25 December 2026)
--   📖 Read chapter 91 of [The Genius Swordsman of Mount Hua](https://anilist.co/manga/188155) (13:08 24 December 2026)
--   📖 Read chapter 152 of [Reincarnated Murim Lord](https://anilist.co/manga/176790) (08:36 23 December 2026)
 
 <!-- ANILIST_ACTIVITY:end -->
 
