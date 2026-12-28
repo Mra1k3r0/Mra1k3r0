@@ -40,11 +40,11 @@
 
 <!-- ANILIST_ACTIVITY:start -->
 
+-   📖 Read chapter 77 of [The Villain's Survival Route](https://anilist.co/manga/187427) (11:20 28 December 2026)
+-   📖 Read chapter 66 of [Unrivaled Spear Ghost](https://anilist.co/manga/201755) (11:14 28 December 2026)
+-   📖 Read chapter 68 of [Rebirth of the Divine Demon](https://anilist.co/manga/199222) (11:04 28 December 2026)
 -   📖 Read chapter 1 - 13 of [Academy Goinmuri Da Haemeogeum](https://anilist.co/manga/221660) (01:46 28 December 2026)
 -   📖 Plans to read [Academy Goinmuri Da Haemeogeum](https://anilist.co/manga/221660) (00:08 28 December 2026)
--   📖 Read chapter 41 of [The Martial Genius Who Remembers Everything](https://anilist.co/manga/211415) (18:11 27 December 2026)
--   📖 Read chapter 119 of [The Legendary Hero is an Academy Honors Student](https://anilist.co/manga/185979) (19:52 26 December 2026)
--   📖 Read chapter 108 of [Blink Master of the Magic Academy](https://anilist.co/manga/178379) (19:32 26 December 2026)
 
 <!-- ANILIST_ACTIVITY:end -->
 
