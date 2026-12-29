@@ -40,11 +40,11 @@
 
 <!-- ANILIST_ACTIVITY:start -->
 
+-   📖 Read chapter 67 of [The Patron of Villains](https://anilist.co/manga/201009) (04:03 29 December 2026)
+-   📖 Read chapter 47 of [Life of a Demon Hunter](https://anilist.co/manga/208364) (03:59 29 December 2026)
 -   📖 Read chapter 77 of [The Villain's Survival Route](https://anilist.co/manga/187427) (11:20 28 December 2026)
 -   📖 Read chapter 66 of [Unrivaled Spear Ghost](https://anilist.co/manga/201755) (11:14 28 December 2026)
 -   📖 Read chapter 68 of [Rebirth of the Divine Demon](https://anilist.co/manga/199222) (11:04 28 December 2026)
--   📖 Read chapter 1 - 13 of [Academy Goinmuri Da Haemeogeum](https://anilist.co/manga/221660) (01:46 28 December 2026)
--   📖 Plans to read [Academy Goinmuri Da Haemeogeum](https://anilist.co/manga/221660) (00:08 28 December 2026)
 
 <!-- ANILIST_ACTIVITY:end -->
 
