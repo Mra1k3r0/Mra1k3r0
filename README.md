@@ -40,11 +40,11 @@
 
 <!-- ANILIST_ACTIVITY:start -->
 
--   📖 Read chapter 223 of [Pick Me Up](https://anilist.co/manga/159441) (13:47 31 December 2026)
+-   📖 Read chapter 197 - 198 of [Cheonhwa Archive's Young Master](https://anilist.co/manga/160693) (19:53 31 December 2026)
+-   📖 Read chapter 223 - 234 of [Pick Me Up](https://anilist.co/manga/159441) (19:39 31 December 2026)
 -   📖 Read chapter 92 of [The Genius Swordsman of Mount Hua](https://anilist.co/manga/188155) (11:23 30 December 2026)
 -   📖 Read chapter 104 of [Black Haze](https://anilist.co/manga/187169) (20:17 29 December 2026)
 -   📖 Read chapter 55 - 61 of [The Sword-Eating Swordmaster](https://anilist.co/manga/204435) (12:02 29 December 2026)
--   📖 Read chapter 67 of [The Patron of Villains](https://anilist.co/manga/201009) (04:03 29 December 2026)
 
 <!-- ANILIST_ACTIVITY:end -->
 
